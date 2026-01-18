@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10;
+    padding: 20;
+    background-color: black;
+    color: orange;
+}
+
+/* header */
+.header{
+    text-align: center;
+    padding: 20px;
+    background-color: blue;
+    color: white;
+    border: 10px solid transparent;
+    border-image: url(d:/Pictures/Camera Roll/Well that escalated quickly.jpg) 30 stretch;
+}
+
+/* content section*/
+.content {
+    padding: 20px;
+
+}
+
+.section {
+    margin: 20px 0;
+    padding: 20px;
+    border: 10px solid transparent;
+    border-image: url(d:/Pictures/Camera Roll/Well that escalated quickly.jpg) 30 round;
+}
+
+/*footer */
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: darkblue;
+    color: yellow;
+    border: 10px solid transparent;
+    border-image: url(d:/Pictures/Camera Roll/My Laptop's Having a Baby.jpg);
+}

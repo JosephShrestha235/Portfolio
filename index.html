@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Joseph Shrestha | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: white;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      padding: 15px;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav li {
+      margin: 0 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: red;
+    }
+
+    header {
+      height: 100vh;
+      background: url("me.jpg") center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-text {
+      background: rgba(0,0,0,0.45);
+      padding: 35px 55px;
+      border-radius: 14px;
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      border-left: 5px solid red;
+      padding-left: 15px;
+      margin-bottom: 30px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .project-card a {
+      color: #ff4d4d;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      background: black;
+      padding: 30px;
+      text-align: center;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero-text">
+    <h1>Joseph Shrestha</h1>
+    <p>Video Editor • Motion Graphics • VFX Artist</p>
+  </div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a professional video editor with over 5 years of experience,
+    specializing in high-retention storytelling, motion graphics, VFX,
+    and custom sound design tailored to client needs.
+  </p>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3><a href="youtube.html">YouTube Video Editing</a></h3>
+      <p>High-retention edits, cinematic storytelling, and motion graphics.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="posters.html">Thumbnails & Posters</a></h3>
+      <p>Eye-catching thumbnail and poster designs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: sujosephshrestha@gmail.com</p>
+  <p>Phone: +977 9860842900</p>
+</section>
+
+<footer>
+  <p>© 2026 Joseph Shrestha</p>
+</footer>
+
+<script>
+  window.addEventListener("beforeunload", () => {
+    sessionStorage.setItem("scrollPosition", window.scrollY);
+  });
+
+  window.addEventListener("load", () => {
+    const scrollPosition = sessionStorage.getItem("scrollPosition");
+    if (scrollPosition !== null) {
+      window.scrollTo(0, parseInt(scrollPosition, 10));
+    }
+  });
+</script>
+
+</body>
+</html>
