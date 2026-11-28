@@ -1,76 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Thumbnails & Posters | Joseph Shrestha</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <style>
-    body {
-      background: #0f0f0f;
-      color: white;
-      font-family: Arial, sans-serif;
-      padding: 80px 40px;
-      margin: 0;
-      text-align: center;
-    }
-
-    .back-btn {
-      position: fixed;
-      top: 20px;
-      left: 20px;
-      padding: 10px 18px;
-      border: 2px solid red;
-      border-radius: 8px;
-      color: red;
-      text-decoration: none;
-      font-weight: bold;
-      background: transparent;
-      transition: all 0.3s ease;
-      z-index: 1000;
-    }
-
-    .back-btn:hover {
-      background: red;
-      color: white;
-    }
-
-    h1 {
-      margin-bottom: 40px;
-    }
-
-    .gallery img {
-      width: 40%;
-      max-width: 900px;
-      margin: 30px auto;
-      display: block;
-      border-radius: 14px;
-      transition: transform 0.3s ease;
-    }
-
-    .gallery img:hover {
-      transform: scale(1.03);
-    }
-
-    @media (max-width: 768px) {
-      .gallery img {
-        width: 90%;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thumbnails & Posters | Joseph Shrestha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Figtree:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="Style.css">
 </head>
-
 <body>
-
-<a href="index.html" class="back-btn">← Back to Portfolio</a>
-
-<h1>Thumbnail & Poster Designs</h1>
-
-<div class="gallery">
-  <img src="project1.png" alt="Poster Design 1">
-  <img src="project2.png" alt="Poster Design 2">
-  <img src="project3.png" alt="Poster Design 3">
-</div>
-
+<nav><a class="logo" href="index.html"><b>JS</b>Joseph Shrestha</a><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#work">Work</a></li><li><a class="pill" href="index.html#contact">Hire me</a></li></ul></nav>
+<header class="pagehead"><a class="back" href="index.html#work">← Back to portfolio</a><h1>Posters & designs</h1><p>Posters, logos and stickers. Click any piece to open it full size.</p></header>
+<main class="gal">
+  <figure class="g1"><a href="project1.png"><img src="project1.png" alt="Travel poster for Nepal"></a><figcaption>Travel poster</figcaption></figure>
+  <figure class="g2"><a href="project2.png"><img src="project2.png" alt="NC Stationery logo"></a><figcaption>NC Stationery logo</figcaption></figure>
+  <figure class="g3"><a href="project3.png"><img src="project3.png" alt="Joseph's Bike YouTube sticker"></a><figcaption>Joseph's Bike channel sticker</figcaption></figure>
+</main>
+<footer><span>© 2026 Joseph Shrestha</span><span>Video editor, drone pilot, AI creator</span></footer>
 </body>
 </html>
